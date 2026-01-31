@@ -1,1 +1,52 @@
 /*  your css code here. If applicable */
+#wrapper{
+	height:100vh;
+	width:100vw;
+	position:relative;
+}
+.product{
+	color:white;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	
+}
+#dsa{
+	position:absolute;
+	top:40vh;
+	left:25px;
+	width:50%;
+	height:50px;
+	background-color:brown;
+	
+}
+#mern{
+	position:absolute;
+	top:40vh;
+	left:400px;
+	height:75px;
+	width:30%;
+	background-color:orange;
+}
+#acciojob{
+	position:absolute;
+	top:60vh;
+	left:60px;
+	background-color:blue;
+	width:75%;
+}
+#buisness-analytics{
+	position:absolute;
+	top:70vh;
+	left:25px;
+	width:40%;
+	background-color:seagreen;
+}
+#spring{
+	position:absolute;
+	top:70vh;
+	left:50%;
+	height:75px;
+	width:50%;
+	background-color:red;
+}
